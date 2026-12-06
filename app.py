@@ -12,8 +12,8 @@ import streamlit as st
 from transformers import pipeline
 
 PATCH = "v1"
-STUDENT_ID = "YOUR_STUDENT_ID"                      # <- change to your student ID
-MODEL_ID = "your-hf-username/web-attack-detector"   # <- change to your Hub repo id
+STUDENT_ID = "21418705"                      # <- change to your student ID
+MODEL_ID = "Claudeface/web-attack-detector"   # <- change to your Hub repo id
 MAX_CHARS = 5000        # longer input is cut before it reaches the model
 MAX_TOKENS = 512        # same token limit used in fine-tuning
 LOW_CONFIDENCE = 0.70   # below this the result is shown with a caution
@@ -38,7 +38,6 @@ EXAMPLES = {
     "Cross-site scripting (XSS)": "/search?q=<script>alert(document.cookie)</script>",
     "Path traversal": "GET /download?file=../../../../etc/passwd HTTP/1.1",
     "Normal search request": "GET /search?q=running+shoes&page=2 HTTP/1.1",
-    "Normal product page request": "GET /products.php?id=42&category=shoes HTTP/1.1",
 }
 
 
