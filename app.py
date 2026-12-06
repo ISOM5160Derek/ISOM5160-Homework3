@@ -38,7 +38,7 @@ EXAMPLES = {
     "Cross-site scripting (XSS)": "/search?q=<script>alert(document.cookie)</script>",
     "Path traversal": "GET /download?file=../../../../etc/passwd HTTP/1.1",
     "Normal search request": "GET /search?q=running+shoes&page=2 HTTP/1.1",
-    "Normal web server log line": '203.0.113.7 - - [05/Dec/2026:10:15:32 +0800] "GET /index.html HTTP/1.1" 200 5320',
+    "Normal product page request": "GET /products.php?id=42&category=shoes HTTP/1.1",
 }
 
 
