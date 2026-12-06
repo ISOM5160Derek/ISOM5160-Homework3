@@ -12,8 +12,8 @@ import streamlit as st
 from transformers import pipeline
 
 PATCH = "v1"
-STUDENT_ID = "21418705"                      # <- change to your student ID
-MODEL_ID = "Claudeface/web-attack-detector"   # <- change to your Hub repo id
+STUDENT_ID = "YOUR_STUDENT_ID"                      # <- change to your student ID
+MODEL_ID = "your-hf-username/web-attack-detector"   # <- change to your Hub repo id
 MAX_CHARS = 5000        # longer input is cut before it reaches the model
 MAX_TOKENS = 512        # same token limit used in fine-tuning
 LOW_CONFIDENCE = 0.70   # below this the result is shown with a caution
